@@ -1,0 +1,38 @@
+{
+  "job_id": "J01",
+  "slug": "prunelab-j01-base",
+  "code_version": "252a275291a3",
+  "start_time": 1795748270.6950734,
+  "end": "2026-11-27T03:34:58+00:00",
+  "wall_h": 0.619,
+  "smoke": false,
+  "counts": {
+    "DONE": 2
+  },
+  "runs": {
+    "c10_vgg16_s0_base": {
+      "status": "DONE",
+      "tier": "A",
+      "epochs_done": 160,
+      "epochs_total": 160,
+      "gpu": 0,
+      "session_s": 770.0,
+      "wall_time_s": 757.6,
+      "acc_fp32": 93.21,
+      "note": ""
+    },
+    "c10_vgg16_s1_base": {
+      "status": "DONE",
+      "tier": "A",
+      "epochs_done": 160,
+      "epochs_total": 160,
+      "gpu": 0,
+      "session_s": 770.0,
+      "wall_time_s": 755.8,
+      "acc_fp32": 93.39,
+      "note": ""
+    }
+  },
+  "working_files": 15,
+  "working_bytes": 117933344
+}

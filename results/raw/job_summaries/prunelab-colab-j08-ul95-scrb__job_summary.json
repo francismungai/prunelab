@@ -1,0 +1,49 @@
+{
+  "job_id": "J08",
+  "slug": "prunelab-j08-ul95-scrb",
+  "code_version": "a2a5784e48b7",
+  "start_time": 1796848093.835712,
+  "end": "2026-12-09T21:57:12+00:00",
+  "wall_h": 1.483,
+  "smoke": false,
+  "counts": {
+    "DONE": 3
+  },
+  "runs": {
+    "c10_vgg16_s0_ul95_scrB": {
+      "status": "DONE",
+      "tier": "E",
+      "epochs_done": 320,
+      "epochs_total": 320,
+      "gpu": 0,
+      "session_s": 1735.0,
+      "wall_time_s": 1712.2,
+      "acc_fp32": 90.41,
+      "note": ""
+    },
+    "c10_vgg16_s1_ul95_scrB": {
+      "status": "DONE",
+      "tier": "E",
+      "epochs_done": 320,
+      "epochs_total": 320,
+      "gpu": 0,
+      "session_s": 1700.0,
+      "wall_time_s": 1681.7,
+      "acc_fp32": 90.13,
+      "note": ""
+    },
+    "c10_vgg16_s2_ul95_scrB": {
+      "status": "DONE",
+      "tier": "E",
+      "epochs_done": 320,
+      "epochs_total": 320,
+      "gpu": 0,
+      "session_s": 1715.0,
+      "wall_time_s": 1699.9,
+      "acc_fp32": 90.81,
+      "note": ""
+    }
+  },
+  "working_files": 23,
+  "working_bytes": 221086648
+}

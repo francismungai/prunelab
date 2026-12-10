@@ -1,0 +1,42 @@
+{
+  "job_id": "C01",
+  "mode": "deploy",
+  "code_version": "4108993d1527",
+  "env": {
+    "torch": "2.11.0+cpu",
+    "cpu_model": "AMD EPYC 7B12",
+    "cpu_count": 4,
+    "quant_engines": [
+      "qnnpack",
+      "onednn",
+      "x86",
+      "fbgemm"
+    ],
+    "python": "3.13.18"
+  },
+  "config": {
+    "threads": 1,
+    "warmup": 100,
+    "iters": 500,
+    "passes": 2,
+    "calib_batches": 32,
+    "max_eval_images": null,
+    "seed": 0
+  },
+  "n_models": 66,
+  "missing": [],
+  "bad_hash": [],
+  "latency_passes_complete": 2,
+  "phase1_h": 1.103,
+  "phase2_h": 0.371,
+  "wall_h": 1.669,
+  "int8_drop_over_1pt": {
+    "c10_vgg16_s1_un95_ftsmall": 1.19,
+    "c10_vgg16_s1_un95_ftlarge": 7.85,
+    "c10_vgg16_s2_un95_ftsmall": 8.88,
+    "c10_vgg16_s2_un95_ftlarge": 20.66,
+    "c10_vgg16_s2_un95_scrE": 27.34
+  },
+  "deploy_rows": 132,
+  "complete": true
+}

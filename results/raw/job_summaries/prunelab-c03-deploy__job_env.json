@@ -1,0 +1,24 @@
+{
+  "job_id": "C03",
+  "expected_code_version": "c7469679b30c",
+  "start_unix": 1796862407.8578694,
+  "python": "3.13.18",
+  "cpu_count": 4,
+  "torch": "2.11.0+cpu",
+  "cuda": null,
+  "cuda_available": false,
+  "gpu_count": 0,
+  "gpus": [],
+  "quant_engines": [
+    "qnnpack",
+    "onednn",
+    "x86",
+    "fbgemm"
+  ],
+  "torchvision": "0.26.0+cpu",
+  "disk_free_gb_kaggle_working": 20.9,
+  "disk_free_gb_tmp": 2698.4,
+  "nvidia_smi": "/bin/sh: 1: nvidia-smi: not found",
+  "lscpu_model": "Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "mem": "total        used        free      shared  buff/cache   available\nMem:              31           1          26           0           4          30"
+}

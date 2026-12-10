@@ -1,0 +1,24 @@
+{
+  "job_id": "J01",
+  "measured_at": "2026-11-27T03:09:15+00:00",
+  "code_version": "252a275291a3",
+  "device": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "method": "isolated single device, synthetic full-size data on device, 20 warm-up + 50 timed steps, extrapolated",
+  "steps_per_epoch": 391,
+  "sec_per_step": {
+    "full": 0.01097572153999863,
+    "st30": 0.011155408079998779,
+    "st50": 0.008853891860003387,
+    "st70": 0.010791882419998728,
+    "un": 0.01187711500000205
+  },
+  "sec_per_epoch": {
+    "full": 4.292,
+    "st30": 4.362,
+    "st50": 3.462,
+    "st70": 4.22,
+    "un": 4.644
+  },
+  "sec_per_eval": 0.212
+}

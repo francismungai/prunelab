@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Extension (not in the pre-registered protocol): 95\% unstructured sparsity with global magnitude pruning (as in Table 2) vs. layer-wise magnitude pruning (every conv and linear layer keeps 5\% of its own weights), same seeds, conditions and hyper-parameters (Scratch-B layer-wise is a post-hoc follow-up). Channels into classifier = channels of the last conv layer still connected to the input through unpruned weights (from the masks; one mask per seed, shared by all conditions). GPU training-time FP32 accuracy; the all-seeds row is mean $\pm$ half-range, (max $-$ min)/2, over 3 seeds; not a standard deviation. Baseline 93.24\%.}
+\label{tab:layerwise}
+\begin{tabular}{lrrrrr}
+\toprule
+Condition & Seed & Global (\%) $^\dagger$ & Layer-wise (\%), all-seeds row: mean $\pm$ half-range over 3 seeds & Layer-wise $-$ global & Channels into classifier (global / layer-wise) \\
+\midrule
+FT-small & 0 & 77.28 & 89.28 & +12.00 & 10 / 512 \\
+FT-small & 1 & 20.36 & 88.74 & +68.38 & 3 / 511 \\
+FT-small & 2 & 51.90 & 88.68 & +36.78 & 1 / 512 \\
+FT-small & all & $^\dagger$ per seed above & 88.90 $\pm$ 0.30 &  &  \\
+FT-large & 0 & 90.95 & 91.28 & +0.33 & 10 / 512 \\
+FT-large & 1 & 58.56 & 91.95 & +33.39 & 3 / 511 \\
+FT-large & 2 & 76.62 & 91.32 & +14.70 & 1 / 512 \\
+FT-large & all & $^\dagger$ per seed above & 91.52 $\pm$ 0.34 &  &  \\
+Scratch-E & 0 & 91.05 & 90.08 & -0.97 & 10 / 512 \\
+Scratch-E & 1 & 10.00 & 89.99 & +79.99 & 3 / 511 \\
+Scratch-E & 2 & 68.17 & 90.38 & +22.21 & 1 / 512 \\
+Scratch-E & all & $^\dagger$ per seed above & 90.15 $\pm$ 0.20 &  &  \\
+Scratch-B & 0 & 89.55 & 90.41 & +0.86 & 10 / 512 \\
+Scratch-B & 1 & 10.00 & 90.13 & +80.13 & 3 / 511 \\
+Scratch-B & 2 & 84.59 & 90.81 & +6.22 & 1 / 512 \\
+Scratch-B & all & $^\dagger$ per seed above & 90.45 $\pm$ 0.34 &  &  \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize
+$^\dagger$ Layer collapse: global magnitude pruning at 95\% leaves only 1--10 channels connected to the classifier (`raw/masks\_95.csv`); seeds disagree by tens of points, so per-seed values are shown (one row per seed) instead of a mean $\pm$ half-range.\\
+\end{table}

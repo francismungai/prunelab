@@ -1,0 +1,20 @@
+{
+  "job_id": "J04",
+  "slug": "prunelab-j04-s2un95",
+  "machine": "gpu",
+  "description": "Extra: seed-2 baseline + seed-2 unstructured 95% (ftsmall, ftlarge, scrE) to measure how often global magnitude pruning collapses at 95%.",
+  "tier": "C",
+  "inputs": [
+    "prunelab-colab-j01-base",
+    "prunelab-colab-j02-struct",
+    "prunelab-colab-j03-unstruct"
+  ],
+  "extras": [],
+  "smoke": null,
+  "runs": [
+    "c10_vgg16_s2_base",
+    "c10_vgg16_s2_un95_ftsmall",
+    "c10_vgg16_s2_un95_ftlarge",
+    "c10_vgg16_s2_un95_scrE"
+  ]
+}

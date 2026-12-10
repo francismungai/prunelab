@@ -1,0 +1,115 @@
+{
+  "job_id": "J06",
+  "slug": "prunelab-j06-s2un",
+  "code_version": "a66f32b67f68",
+  "start_time": 1795810909.0399513,
+  "end": "2026-11-27T22:17:00+00:00",
+  "wall_h": 1.92,
+  "smoke": false,
+  "counts": {
+    "DONE": 9
+  },
+  "runs": {
+    "c10_vgg16_s2_un50_ftsmall": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 40,
+      "epochs_total": 40,
+      "gpu": 0,
+      "session_s": 230.0,
+      "wall_time_s": 216.0,
+      "acc_fp32": 93.09,
+      "note": ""
+    },
+    "c10_vgg16_s2_un50_ftlarge": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 40,
+      "epochs_total": 40,
+      "gpu": 0,
+      "session_s": 225.0,
+      "wall_time_s": 213.0,
+      "acc_fp32": 93.63,
+      "note": ""
+    },
+    "c10_vgg16_s2_un50_scrE": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 160,
+      "epochs_total": 160,
+      "gpu": 0,
+      "session_s": 880.0,
+      "wall_time_s": 866.5,
+      "acc_fp32": 93.19,
+      "note": ""
+    },
+    "c10_vgg16_s2_un80_ftsmall": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 40,
+      "epochs_total": 40,
+      "gpu": 0,
+      "session_s": 230.0,
+      "wall_time_s": 215.8,
+      "acc_fp32": 93.03,
+      "note": ""
+    },
+    "c10_vgg16_s2_un80_ftlarge": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 40,
+      "epochs_total": 40,
+      "gpu": 0,
+      "session_s": 225.0,
+      "wall_time_s": 213.7,
+      "acc_fp32": 93.32,
+      "note": ""
+    },
+    "c10_vgg16_s2_un80_scrE": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 160,
+      "epochs_total": 160,
+      "gpu": 0,
+      "session_s": 875.0,
+      "wall_time_s": 861.9,
+      "acc_fp32": 93.6,
+      "note": ""
+    },
+    "c10_vgg16_s2_un50_scrB": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 203,
+      "epochs_total": 203,
+      "gpu": 0,
+      "session_s": 1095.0,
+      "wall_time_s": 1083.0,
+      "acc_fp32": 93.64,
+      "note": ""
+    },
+    "c10_vgg16_s2_un80_scrB": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 283,
+      "epochs_total": 283,
+      "gpu": 0,
+      "session_s": 1495.0,
+      "wall_time_s": 1482.1,
+      "acc_fp32": 93.58,
+      "note": ""
+    },
+    "c10_vgg16_s2_un95_scrB": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 320,
+      "epochs_total": 320,
+      "gpu": 0,
+      "session_s": 1645.0,
+      "wall_time_s": 1628.8,
+      "acc_fp32": 84.59,
+      "note": ""
+    }
+  },
+  "working_files": 71,
+  "working_bytes": 810527886
+}

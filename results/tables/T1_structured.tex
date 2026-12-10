@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Structured (filter) pruning of VGG-16 on CIFAR-10. Final-epoch test accuracy measured on the GPU at the end of training, mean $\pm$ half-range, (max $-$ min)/2, over 3 seeds; not a standard deviation. Baseline 93.24 $\pm$ 0.13\% (14.72 M params, 314.2 M MACs). Scratch-B epochs = min(round(160 $\times$ MACs\_full / MACs\_pruned), 320); the 320-epoch cap gives 30\%: 328 uncapped epochs → 98\% of a matched budget, 50\%: 634 uncapped epochs → 50\% of a matched budget, 70\%: 1771 uncapped epochs → 18\% of a matched budget.}
+\label{tab:structured}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Filters removed (\%) & Condition & Epochs & Test acc. (\%), mean $\pm$ half-range over 3 seeds & $\Delta$ vs. baseline & Seeds & Params (M) & MACs (M) & Scratch-B uncapped epochs / share of matched budget \\
+\midrule
+30 & FT-small & 40 & 91.92 $\pm$ 0.07 & -1.32 & 3 & 7.20 & 153.1 &  \\
+30 & FT-large & 40 & 93.06 $\pm$ 0.13 & -0.19 & 3 & 7.20 & 153.1 &  \\
+30 & FT-rewind-160 & 160 & 93.31 $\pm$ 0.10 & +0.07 & 3 & 7.20 & 153.1 &  \\
+30 & Scratch-E & 160 & 92.84 $\pm$ 0.16 & -0.40 & 3 & 7.20 & 153.1 &  \\
+30 & Scratch-B & 320 & 93.43 $\pm$ 0.12 & +0.19 & 3 & 7.20 & 153.1 & 328 / 98\% \\
+50 & FT-small & 40 & 90.84 $\pm$ 0.09 & -2.40 & 3 & 3.68 & 79.2 &  \\
+50 & FT-large & 40 & 92.56 $\pm$ 0.04 & -0.69 & 3 & 3.68 & 79.2 &  \\
+50 & FT-rewind-160 & 160 & 93.07 $\pm$ 0.26 & -0.18 & 3 & 3.68 & 79.2 &  \\
+50 & Scratch-E & 160 & 92.35 $\pm$ 0.27 & -0.89 & 3 & 3.68 & 79.2 &  \\
+50 & Scratch-B & 320 & 92.87 $\pm$ 0.09 & -0.38 & 3 & 3.68 & 79.2 & 634 / 50\% \\
+70 & FT-small & 40 & 87.69 $\pm$ 0.14 & -5.56 & 3 & 1.32 & 28.4 &  \\
+70 & FT-large & 40 & 90.98 $\pm$ 0.17 & -2.27 & 3 & 1.32 & 28.4 &  \\
+70 & FT-rewind-160 & 160 & 90.24 $\pm$ 0.20 & -3.00 & 3 & 1.32 & 28.4 &  \\
+70 & Scratch-E & 160 & 90.47 $\pm$ 0.09 & -2.77 & 3 & 1.32 & 28.4 &  \\
+70 & Scratch-B & 320 & 91.09 $\pm$ 0.20 & -2.15 & 3 & 1.32 & 28.4 & 1771 / 18\% \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize
+FT-rewind-160 (post-hoc follow-up, not pre-registered): the inherited pruned weights trained for 160 epochs with exactly the Scratch-E schedule (LR 0.1, $\times$0.1 at epochs 80 and 120).\\
+\end{table}

@@ -1,0 +1,24 @@
+{
+  "job_id": "J00",
+  "measured_at": "2026-11-26T23:01:18+00:00",
+  "code_version": "ea033f346d85",
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "method": "isolated single device, synthetic full-size data on device, 20 warm-up + 50 timed steps, extrapolated",
+  "steps_per_epoch": 391,
+  "sec_per_step": {
+    "full": 0.01930970639999998,
+    "st30": 0.01924427430000037,
+    "st50": 0.009173413359999927,
+    "st70": 0.011025252399999772,
+    "un": 0.020374958780000157
+  },
+  "sec_per_epoch": {
+    "full": 7.55,
+    "st30": 7.525,
+    "st50": 3.587,
+    "st70": 4.311,
+    "un": 7.967
+  },
+  "sec_per_eval": 0.405
+}

@@ -1,0 +1,34 @@
+{
+  "job_id": "J05",
+  "slug": "prunelab-j05-tierc",
+  "machine": "gpu",
+  "description": "Rest of tier C: seed 2 structured (12 runs, baseline from J04), then unstructured scrB seeds 0/1 (6 runs).",
+  "tier": "C",
+  "inputs": [
+    "prunelab-colab-j01-base",
+    "prunelab-colab-j02-struct",
+    "prunelab-colab-j03-unstruct"
+  ],
+  "extras": [],
+  "smoke": null,
+  "runs": [
+    "c10_vgg16_s2_st30_ftsmall",
+    "c10_vgg16_s2_st30_ftlarge",
+    "c10_vgg16_s2_st30_scrE",
+    "c10_vgg16_s2_st30_scrB",
+    "c10_vgg16_s2_st50_ftsmall",
+    "c10_vgg16_s2_st50_ftlarge",
+    "c10_vgg16_s2_st50_scrE",
+    "c10_vgg16_s2_st50_scrB",
+    "c10_vgg16_s2_st70_ftsmall",
+    "c10_vgg16_s2_st70_ftlarge",
+    "c10_vgg16_s2_st70_scrE",
+    "c10_vgg16_s2_st70_scrB",
+    "c10_vgg16_s0_un50_scrB",
+    "c10_vgg16_s0_un80_scrB",
+    "c10_vgg16_s0_un95_scrB",
+    "c10_vgg16_s1_un50_scrB",
+    "c10_vgg16_s1_un80_scrB",
+    "c10_vgg16_s1_un95_scrB"
+  ]
+}

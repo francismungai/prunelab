@@ -1,0 +1,32 @@
+{
+  "job_id": "J03",
+  "slug": "prunelab-j03-unstruct",
+  "machine": "gpu",
+  "description": "All 18 unstructured runs (seeds 0,1).",
+  "tier": "B",
+  "inputs": [
+    "prunelab-j01-base"
+  ],
+  "extras": [],
+  "smoke": null,
+  "runs": [
+    "c10_vgg16_s0_un50_ftsmall",
+    "c10_vgg16_s0_un50_ftlarge",
+    "c10_vgg16_s0_un50_scrE",
+    "c10_vgg16_s0_un80_ftsmall",
+    "c10_vgg16_s0_un80_ftlarge",
+    "c10_vgg16_s0_un80_scrE",
+    "c10_vgg16_s0_un95_ftsmall",
+    "c10_vgg16_s0_un95_ftlarge",
+    "c10_vgg16_s0_un95_scrE",
+    "c10_vgg16_s1_un50_ftsmall",
+    "c10_vgg16_s1_un50_ftlarge",
+    "c10_vgg16_s1_un50_scrE",
+    "c10_vgg16_s1_un80_ftsmall",
+    "c10_vgg16_s1_un80_ftlarge",
+    "c10_vgg16_s1_un80_scrE",
+    "c10_vgg16_s1_un95_ftsmall",
+    "c10_vgg16_s1_un95_ftlarge",
+    "c10_vgg16_s1_un95_scrE"
+  ]
+}

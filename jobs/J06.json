@@ -1,0 +1,27 @@
+{
+  "job_id": "J06",
+  "slug": "prunelab-j06-s2un",
+  "machine": "gpu",
+  "description": "Extra: seed 2 for unstructured 50/80% (ftsmall, ftlarge, scrE) and unstructured Scratch-B 50/80/95%, so every unstructured cell has 3 seeds.",
+  "tier": "C",
+  "inputs": [
+    "prunelab-colab-j01-base",
+    "prunelab-colab-j02-struct",
+    "prunelab-colab-j03-unstruct",
+    "prunelab-colab-j04-s2un95",
+    "prunelab-colab-j05-tierc"
+  ],
+  "extras": [],
+  "smoke": null,
+  "runs": [
+    "c10_vgg16_s2_un50_ftsmall",
+    "c10_vgg16_s2_un50_ftlarge",
+    "c10_vgg16_s2_un50_scrE",
+    "c10_vgg16_s2_un80_ftsmall",
+    "c10_vgg16_s2_un80_ftlarge",
+    "c10_vgg16_s2_un80_scrE",
+    "c10_vgg16_s2_un50_scrB",
+    "c10_vgg16_s2_un80_scrB",
+    "c10_vgg16_s2_un95_scrB"
+  ]
+}

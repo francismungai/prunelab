@@ -1,0 +1,24 @@
+{
+  "job_id": "J07",
+  "slug": "prunelab-j07-layerwise",
+  "machine": "gpu",
+  "description": "Extension (tier D): layer-wise L1 unstructured pruning at 95% (same fraction removed from every conv/linear layer), seeds 0/1/2, FT-small/FT-large/Scratch-E. Control for the 95% global-pruning layer collapse.",
+  "tier": "D",
+  "inputs": [
+    "prunelab-colab-j01-base",
+    "prunelab-colab-j04-s2un95"
+  ],
+  "extras": [],
+  "smoke": null,
+  "runs": [
+    "c10_vgg16_s0_ul95_ftsmall",
+    "c10_vgg16_s0_ul95_ftlarge",
+    "c10_vgg16_s0_ul95_scrE",
+    "c10_vgg16_s1_ul95_ftsmall",
+    "c10_vgg16_s1_ul95_ftlarge",
+    "c10_vgg16_s1_ul95_scrE",
+    "c10_vgg16_s2_ul95_ftsmall",
+    "c10_vgg16_s2_ul95_ftlarge",
+    "c10_vgg16_s2_ul95_scrE"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "job_id": "J02",
+  "slug": "prunelab-j02-struct",
+  "machine": "gpu",
+  "description": "All 24 structured runs (seeds 0,1).",
+  "tier": "A",
+  "inputs": [
+    "prunelab-j01-base"
+  ],
+  "extras": [],
+  "smoke": null,
+  "runs": [
+    "c10_vgg16_s0_st30_ftsmall",
+    "c10_vgg16_s0_st30_ftlarge",
+    "c10_vgg16_s0_st30_scrE",
+    "c10_vgg16_s0_st30_scrB",
+    "c10_vgg16_s0_st50_ftsmall",
+    "c10_vgg16_s0_st50_ftlarge",
+    "c10_vgg16_s0_st50_scrE",
+    "c10_vgg16_s0_st50_scrB",
+    "c10_vgg16_s0_st70_ftsmall",
+    "c10_vgg16_s0_st70_ftlarge",
+    "c10_vgg16_s0_st70_scrE",
+    "c10_vgg16_s0_st70_scrB",
+    "c10_vgg16_s1_st30_ftsmall",
+    "c10_vgg16_s1_st30_ftlarge",
+    "c10_vgg16_s1_st30_scrE",
+    "c10_vgg16_s1_st30_scrB",
+    "c10_vgg16_s1_st50_ftsmall",
+    "c10_vgg16_s1_st50_ftlarge",
+    "c10_vgg16_s1_st50_scrE",
+    "c10_vgg16_s1_st50_scrB",
+    "c10_vgg16_s1_st70_ftsmall",
+    "c10_vgg16_s1_st70_ftlarge",
+    "c10_vgg16_s1_st70_scrE",
+    "c10_vgg16_s1_st70_scrB"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "job_id": "J08",
+  "slug": "prunelab-j08-ul95-scrb",
+  "machine": "gpu",
+  "description": "Post-hoc follow-up (tier E): layer-wise 95% unstructured Scratch-B, seeds 0/1/2, same Scratch-B rule as every other cell (capped at 320 epochs). Reuses the J07 layer-wise masks.",
+  "tier": "E",
+  "inputs": [
+    "prunelab-colab-j01-base",
+    "prunelab-colab-j04-s2un95",
+    "prunelab-colab-j07-layerwise"
+  ],
+  "extras": [],
+  "smoke": null,
+  "runs": [
+    "c10_vgg16_s0_ul95_scrB",
+    "c10_vgg16_s1_ul95_scrB",
+    "c10_vgg16_s2_ul95_scrB"
+  ]
+}

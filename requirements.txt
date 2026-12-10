@@ -1,0 +1,25 @@
+# Local environment (Python 3.11 venv at .venv/). Install with:
+#   .venv\Scripts\python -m pip install -r requirements.txt
+#
+# torch / torchvision: pinned to the versions on the Kaggle GPU image as logged by J00 (2026-11-26):
+# torch 2.11.0+cu130, torchvision 0.26.0+cu130, Python 3.13.16, CUDA 13.0 (Kaggle); local uses the CPU builds.
+# Re-check job_env.json after every job; if Kaggle upgrades torch, re-pin and re-run the tests.
+# Torch is NOT reinstalled on Kaggle; only requirements-kaggle.txt is pip-installed there.
+torch==2.11.0
+torchvision==0.26.0
+
+# Pruning (also installed on Kaggle via requirements-kaggle.txt). 1.6.1 API: tp.pruner.BasePruner,
+# `pruning_ratio` (MetaPruner/MagnitudePruner are deprecated aliases; ch_sparsity is the old name).
+torch-pruning==1.6.1
+
+# Kaggle CLI. 2.2.5 imports `six` without declaring it, so it is pinned here explicitly.
+kaggle==2.2.5
+six==1.17.0
+python-dotenv==1.2.4
+tzdata
+
+# Analysis, figures, tests
+numpy==2.4.6
+pandas==3.1.1
+matplotlib==3.11.2
+pytest==9.2.0

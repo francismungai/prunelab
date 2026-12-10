@@ -1,0 +1,2 @@
+# Extras pip-installed inside Kaggle kernels (torch/torchvision come from the Kaggle image).
+torch-pruning==1.6.1

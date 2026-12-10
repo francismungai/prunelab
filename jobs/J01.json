@@ -1,0 +1,16 @@
+{
+  "job_id": "J01",
+  "slug": "prunelab-j01-base",
+  "machine": "gpu",
+  "description": "Both baselines (one per GPU) + full-size epoch timing.",
+  "tier": "A",
+  "inputs": [],
+  "extras": [
+    "timing"
+  ],
+  "smoke": null,
+  "runs": [
+    "c10_vgg16_s0_base",
+    "c10_vgg16_s1_base"
+  ]
+}

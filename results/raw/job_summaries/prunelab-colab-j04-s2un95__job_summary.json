@@ -1,0 +1,60 @@
+{
+  "job_id": "J04",
+  "slug": "prunelab-j04-s2un95",
+  "code_version": "5d27297e31ef",
+  "start_time": 1795784259.1226137,
+  "end": "2026-11-27T13:32:19+00:00",
+  "wall_h": 0.578,
+  "smoke": false,
+  "counts": {
+    "DONE": 4
+  },
+  "runs": {
+    "c10_vgg16_s2_base": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 160,
+      "epochs_total": 160,
+      "gpu": 0,
+      "session_s": 825.0,
+      "wall_time_s": 813.0,
+      "acc_fp32": 93.13,
+      "note": ""
+    },
+    "c10_vgg16_s2_un95_ftsmall": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 40,
+      "epochs_total": 40,
+      "gpu": 0,
+      "session_s": 210.0,
+      "wall_time_s": 198.5,
+      "acc_fp32": 51.9,
+      "note": ""
+    },
+    "c10_vgg16_s2_un95_ftlarge": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 40,
+      "epochs_total": 40,
+      "gpu": 0,
+      "session_s": 215.0,
+      "wall_time_s": 203.8,
+      "acc_fp32": 76.62,
+      "note": ""
+    },
+    "c10_vgg16_s2_un95_scrE": {
+      "status": "DONE",
+      "tier": "C",
+      "epochs_done": 160,
+      "epochs_total": 160,
+      "gpu": 0,
+      "session_s": 820.0,
+      "wall_time_s": 808.0,
+      "acc_fp32": 68.17,
+      "note": ""
+    }
+  },
+  "working_files": 32,
+  "working_bytes": 353691280
+}

@@ -1,0 +1,40 @@
+# secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+access_token
+access_token.txt
+.kaggle/
+
+# python / tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# generated / large
+kaggle/build/
+_local_smoke/
+/data/
+# raw job outputs (checkpoints, logs); kept outside git
+/artifacts/
+*.pt
+*.pth
+*.tar.gz
+
+# results/ is committed, including results/raw/
+!results/**
+
+# Google Drive for desktop sync temp files
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# local notes and logs
+notes/
+kaggle/push_log.jsonl

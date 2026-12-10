@@ -1,0 +1,45 @@
+{
+  "job_id": "J00",
+  "slug": "prunelab-j00-smoke",
+  "machine": "gpu",
+  "description": "Every code path for 2 epochs on 2,000 training images (seed 0, all cells and conditions incl. unstructured scrB); GPU/CPU info; epoch timing; INT8/latency code-path check.",
+  "tier": "-",
+  "inputs": [],
+  "extras": [
+    "timing",
+    "deploy_check"
+  ],
+  "smoke": {
+    "n_train": 2000,
+    "n_test": null,
+    "epochs": 2
+  },
+  "runs": [
+    "c10_vgg16_s0_base",
+    "c10_vgg16_s0_st30_ftsmall",
+    "c10_vgg16_s0_st30_ftlarge",
+    "c10_vgg16_s0_st30_scrE",
+    "c10_vgg16_s0_st30_scrB",
+    "c10_vgg16_s0_st50_ftsmall",
+    "c10_vgg16_s0_st50_ftlarge",
+    "c10_vgg16_s0_st50_scrE",
+    "c10_vgg16_s0_st50_scrB",
+    "c10_vgg16_s0_st70_ftsmall",
+    "c10_vgg16_s0_st70_ftlarge",
+    "c10_vgg16_s0_st70_scrE",
+    "c10_vgg16_s0_st70_scrB",
+    "c10_vgg16_s0_un50_ftsmall",
+    "c10_vgg16_s0_un50_ftlarge",
+    "c10_vgg16_s0_un50_scrE",
+    "c10_vgg16_s0_un80_ftsmall",
+    "c10_vgg16_s0_un80_ftlarge",
+    "c10_vgg16_s0_un80_scrE",
+    "c10_vgg16_s0_un95_ftsmall",
+    "c10_vgg16_s0_un95_ftlarge",
+    "c10_vgg16_s0_un95_scrE",
+    "c10_vgg16_s0_un50_scrB",
+    "c10_vgg16_s0_un80_scrB",
+    "c10_vgg16_s0_un95_scrB"
+  ],
+  "timeout_s": 5400
+}

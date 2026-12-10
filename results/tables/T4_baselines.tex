@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Unpruned VGG-16 (BN) baselines on CIFAR-10, final-epoch test accuracy measured on the GPU at the end of training; summary row = mean $\pm$ half-range, (max $-$ min)/2, over 3 seeds; not a standard deviation.}
+\label{tab:baselines}
+\begin{tabular}{lrrrl}
+\toprule
+Seed & Test acc. (\%) & Epochs & Train time (min) & GPU \\
+\midrule
+0 & 93.21 & 160 & 12.6 & NVIDIA L4 \\
+1 & 93.39 & 160 & 12.6 & NVIDIA L4 \\
+2 & 93.13 & 160 & 13.6 & NVIDIA L4 \\
+mean $\pm$ half-range over 3 seeds & 93.24 $\pm$ 0.13 &  &  &  \\
+prior work & $\approx$93.5 &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}

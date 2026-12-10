@@ -1,0 +1,22 @@
+{
+  "dataset": "frankmungai77/prunelab-models-extra2",
+  "n_runs": 15,
+  "runs": [
+    "c10_vgg16_s0_st30_ftrw160",
+    "c10_vgg16_s0_st50_ftrw160",
+    "c10_vgg16_s0_st70_ftrw160",
+    "c10_vgg16_s0_ul95_ftrw160",
+    "c10_vgg16_s0_ul95_scrB",
+    "c10_vgg16_s1_st30_ftrw160",
+    "c10_vgg16_s1_st50_ftrw160",
+    "c10_vgg16_s1_st70_ftrw160",
+    "c10_vgg16_s1_ul95_ftrw160",
+    "c10_vgg16_s1_ul95_scrB",
+    "c10_vgg16_s2_st30_ftrw160",
+    "c10_vgg16_s2_st50_ftrw160",
+    "c10_vgg16_s2_st70_ftrw160",
+    "c10_vgg16_s2_ul95_ftrw160",
+    "c10_vgg16_s2_ul95_scrB"
+  ],
+  "uploaded": "2026-12-09 18:24"
+}

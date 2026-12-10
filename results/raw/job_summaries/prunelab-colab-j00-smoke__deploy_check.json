@@ -1,0 +1,54 @@
+{
+  "measured_at": "2026-11-27T03:08:03+00:00",
+  "torch": "2.14.1+cu130",
+  "supported_engines": [
+    "qnnpack",
+    "onednn",
+    "x86",
+    "fbgemm"
+  ],
+  "models": {
+    "c10_vgg16_s0_base": {
+      "engine": "x86",
+      "acc_fp32_cpu": 31.3,
+      "acc_int8": 31.0,
+      "size_fp32": 58955123,
+      "size_fp32_gz": 54698766,
+      "size_int8": 14825889,
+      "size_int8_gz": 13313636,
+      "lat_fp32_med": 16.828626,
+      "lat_fp32_p90": 17.1120804,
+      "lat_int8_med": 4.871411,
+      "lat_int8_p90": 5.0912168,
+      "threads": 1
+    },
+    "c10_vgg16_s0_st30_ftsmall": {
+      "engine": "x86",
+      "acc_fp32_cpu": 26.1,
+      "acc_int8": 26.9,
+      "size_fp32": 28842995,
+      "size_fp32_gz": 26753822,
+      "size_int8": 7276449,
+      "size_int8_gz": 6553312,
+      "lat_fp32_med": 10.035871499999999,
+      "lat_fp32_p90": 10.2255463,
+      "lat_int8_med": 3.7919995,
+      "lat_int8_p90": 3.9196752999999998,
+      "threads": 1
+    },
+    "c10_vgg16_s0_un50_ftsmall": {
+      "engine": "x86",
+      "acc_fp32_cpu": 31.7,
+      "acc_int8": 31.7,
+      "size_fp32": 58955123,
+      "size_fp32_gz": 33046129,
+      "size_int8": 14825889,
+      "size_int8_gz": 9467027,
+      "lat_fp32_med": 16.263949,
+      "lat_fp32_p90": 16.4274244,
+      "lat_int8_med": 4.8022365,
+      "lat_int8_p90": 5.079573,
+      "threads": 1
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "job_id": "J09",
+  "slug": "prunelab-j09-ftrewind",
+  "machine": "gpu",
+  "description": "Post-hoc follow-up (tier E): FT-rewind-160 = inherited pruned weights trained 160 epochs with the Scratch-E schedule (SGD, LR 0.1, x0.1 at 80/120), so only the starting weights differ from Scratch-E. Structured 30/50/70% and layer-wise 95%, seeds 0/1/2. Reuses the existing pruned cells (J02/J05 structured, J07 layer-wise).",
+  "tier": "E",
+  "inputs": [
+    "prunelab-colab-j01-base",
+    "prunelab-colab-j02-struct",
+    "prunelab-colab-j04-s2un95",
+    "prunelab-colab-j05-tierc",
+    "prunelab-colab-j07-layerwise"
+  ],
+  "extras": [],
+  "smoke": null,
+  "runs": [
+    "c10_vgg16_s0_st30_ftrw160",
+    "c10_vgg16_s0_st50_ftrw160",
+    "c10_vgg16_s0_st70_ftrw160",
+    "c10_vgg16_s0_ul95_ftrw160",
+    "c10_vgg16_s1_st30_ftrw160",
+    "c10_vgg16_s1_st50_ftrw160",
+    "c10_vgg16_s1_st70_ftrw160",
+    "c10_vgg16_s1_ul95_ftrw160",
+    "c10_vgg16_s2_st30_ftrw160",
+    "c10_vgg16_s2_st50_ftrw160",
+    "c10_vgg16_s2_st70_ftrw160",
+    "c10_vgg16_s2_ul95_ftrw160"
+  ]
+}
